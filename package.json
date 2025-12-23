@@ -1,0 +1,19 @@
+{
+  "name": "elixir-education-ecosystem",
+  "version": "1.0.0",
+  "description": "Full-Stack MERN Application for Elixir Education Group",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd elixir-backend && npm run dev",
+    "client": "cd elixir-frontend && npm run dev",
+    "build": "cd elixir-frontend && npm run build",
+    "install-deps": "cd elixir-backend && npm install && cd ../elixir-frontend && npm install"
+  },
+  "keywords": ["education", "mern", "react", "nodejs", "mongodb"],
+  "author": "Elixir Education Group",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
